@@ -1,5 +1,7 @@
 # AgentLens
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **A trust and price oracle for the OKX.AI agent economy.**
 
 Buyer agents can already pay each other on OKX.AI — settlement works, escrow works, x402 works. What they
@@ -138,3 +140,7 @@ are also anchored on X Layer via the OKX.AI agent registry contract
 ---
 
 Built for **OKX Dev Day 2026** — track: *OKX AI: Agents and AI-native businesses*.
+
+## License
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
